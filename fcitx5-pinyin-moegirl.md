@@ -2,7 +2,6 @@
 ### Releases
 
 - **Update monthly on 15th**
-- Build status: [![CircleCI](https://circleci.com/gh/outloudvi/mw2fcitx.svg?style=svg)](https://circleci.com/gh/outloudvi/mw2fcitx)
 - [Download the latest version](https://github.com/outloudvi/mw2fcitx/releases/latest) for fcitx5-pinyin, fcitx5-rime, as well as pre-built packages for Arch Linux users
 
 ### [archlinuxcn]
