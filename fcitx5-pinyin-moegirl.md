@@ -1,3 +1,4 @@
+See [`pkg-moegirl`](https://github.com/outloudvi/mw2fcitx/tree/pkg-moegirl) branch for the process of building the dictionary of moegirl.org.cn.
 
 ### Releases
 
