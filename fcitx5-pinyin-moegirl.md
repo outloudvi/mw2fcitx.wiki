@@ -9,11 +9,11 @@ See [`pkg-moegirl`](https://github.com/outloudvi/mw2fcitx/tree/pkg-moegirl) bran
 
 ### Arch Linux (archlinuxcn)
 
-Thanks for [@imlonghao](https://github.com/imlonghao) ([archlinuxcn/repo@6ca3779](https://github.com/archlinuxcn/repo/commit/6ca3779c99fc1115dc1e9b1cfdf9ffbc67825b96)), this dictionary is available packaged at the [archlinuxcn](https://github.com/archlinuxcn/repo) repository.
+Thanks to [@imlonghao](https://github.com/imlonghao) ([archlinuxcn/repo@6ca3779](https://github.com/archlinuxcn/repo/commit/6ca3779c99fc1115dc1e9b1cfdf9ffbc67825b96)), this dictionary is available packaged at the [archlinuxcn](https://github.com/archlinuxcn/repo) repository.
 
 ### AOSC
 
-Thanks for [@eatradish](https://github.com/eatradish) ([AOSC-Dev/aosc-os-abbs@4f4c619](https://github.com/AOSC-Dev/aosc-os-abbs/commit/4f4c619832569b2d999e37ef908bda991af16c86#diff-22682fd6b162c8861acf1fb62720b116)), this dictionary is available packaged at the official AOSC repository.
+Thanks to [@eatradish](https://github.com/eatradish) ([AOSC-Dev/aosc-os-abbs@4f4c619](https://github.com/AOSC-Dev/aosc-os-abbs/commit/4f4c619832569b2d999e37ef908bda991af16c86#diff-22682fd6b162c8861acf1fb62720b116)), this dictionary is available packaged at the official AOSC repository.
 
 ## Installation
 
