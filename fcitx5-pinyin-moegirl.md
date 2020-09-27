@@ -1,19 +1,37 @@
 See [`pkg-moegirl`](https://github.com/outloudvi/mw2fcitx/tree/pkg-moegirl) branch for the process of building the dictionary of moegirl.org.cn.
 
-### Releases
+## Releases
 
 - **Update monthly on 15th**
 - [Download the latest version](https://github.com/outloudvi/mw2fcitx/releases/latest) for fcitx5-pinyin, fcitx5-rime, as well as pre-built packages for Arch Linux users
 
-### [archlinuxcn]
+## Per-distribution builds
+
+### Arch Linux (archlinuxcn)
 
 Thanks for [@imlonghao](https://github.com/imlonghao) ([archlinuxcn/repo@6ca3779](https://github.com/archlinuxcn/repo/commit/6ca3779c99fc1115dc1e9b1cfdf9ffbc67825b96)), this dictionary is available packaged at the [archlinuxcn](https://github.com/archlinuxcn/repo) repository.
+
+### AOSC
+
+Thanks for [@eatradish](https://github.com/eatradish) ([AOSC-Dev/aosc-os-abbs@4f4c619](https://github.com/AOSC-Dev/aosc-os-abbs/commit/4f4c619832569b2d999e37ef908bda991af16c86#diff-22682fd6b162c8861acf1fb62720b116)), this dictionary is available packaged at the official AOSC repository.
 
 ## Installation
 
 ### Arch Linux
 
-1. Install the package `fcitx5-pinyin-moegirl` / `fcitx5-pinyin-moegirl-rime` from releases (or [[archlinuxcn]](https://github.com/archlinuxcn/repo)!).
+1. Add `archlinuxcn` repo to your `pacman.conf`.
+2.
+``` sh
+sudo pacman -S fcitx5-pinyin-moegirl
+# sudo apt install fcitx5-pinyin-moegirl-rime # for Rime users
+```
+
+### AOSC
+
+``` sh
+sudo apt install fcitx5-pinyin-moegirl
+# sudo apt install rime-pinyin-moegirl for Rime users
+```
 
 ### Others
 
