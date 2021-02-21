@@ -2,6 +2,13 @@ Build status: ![Build dictionary](https://github.com/outloudvi/mw2fcitx/workflow
 
 See [`pkg-moegirl`](https://github.com/outloudvi/mw2fcitx/tree/pkg-moegirl) branch for the process of building the dictionary of moegirl.org.cn.
 
+## Extra dictionaries
+
+With [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72dab1ac53eca106badf3d36ffd1658abe5/utils/pagelink.ext.py), we extended the dictionary further.
+
+* [extras/pcr.txt](https://github.com/outloudvi/mw2fcitx/commit/86d1313fe148907c0280de8be14c53fcc8a9346a) - via [Template:公主连结Re:Dive/登场人物](https://zh.moegirl.org.cn/Template:公主连结Re:Dive/登场人物)
+  * `python utils/pagelink.ext.py https://zh.moegirl.org.cn/api.php Template:公主连结Re:Dive/登场人物`
+
 ## Releases
 
 - **Update monthly on 15th**
