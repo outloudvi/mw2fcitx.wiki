@@ -9,6 +9,8 @@ With [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72d
 * [extras/pcr.txt](https://github.com/outloudvi/mw2fcitx/commit/86d1313fe148907c0280de8be14c53fcc8a9346a) - via [Template:公主连结Re:Dive/登场人物](https://zh.moegirl.org.cn/Template:公主连结Re:Dive/登场人物)
   * `python utils/pagelink.ext.py https://zh.moegirl.org.cn/api.php Template:公主连结Re:Dive/登场人物`
 
+* [extras/idolypride.txt](https://github.com/outloudvi/mw2fcitx/commit/d8f78983538c4f6db0d5047ddef35fb466adea5c) - via [Template:IDOLY_PRIDE](https://zh.moegirl.org.cn/Template:IDOLY_PRIDE)
+
 ## Releases
 
 - **Update monthly on 15th**
