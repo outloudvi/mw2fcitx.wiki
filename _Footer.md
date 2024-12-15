@@ -1,0 +1,1 @@
+[mw2fcitx 配置例](https://github.com/outloudvi/mw2fcitx/blob/master/mw2fcitx/sample_config.py) | [萌娘百科词库](https://github.com/outloudvi/mw2fcitx/wiki/fcitx5-pinyin-moegirl)
