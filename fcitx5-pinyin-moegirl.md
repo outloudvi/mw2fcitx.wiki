@@ -11,16 +11,22 @@ With [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72d
 
 ## Releases
 
-- **Update monthly on around 9th** - automatic pipeline paused due to API restrictions of zh.moegirl.org.cn (#13)
+- **Update monthly on around 9th** - automatic pipeline paused due to API restrictions of zh.moegirl.org.cn ([#13](https://github.com/outloudvi/mw2fcitx/issues/13))
 - [Download the latest version](https://github.com/outloudvi/mw2fcitx/releases/latest) for fcitx5 dictionary file, RIME dictionary file, or pre-built packages for Arch Linux users
 
 ## Per-distro builds
 
-### Arch Linux (via archlinuxcn)
+> [!NOTE]
+>
+> These packages are built by packagers of the corresponding repository. In some rare cases, we are unable to fix issues related to these packages. 
+
+### Arch Linux (via AUR or archlinuxcn)
+
+Thanks to BryanLiang, DeepChirp and ryosuke, this dictionary is available on AUR: [`fcitx5-pinyin-moegirl`](https://aur.archlinux.org/packages/fcitx5-pinyin-moegirl) and [`rime-pinyin-moegirl`](https://aur.archlinux.org/packages/rime-pinyin-moegirl).
 
 Thanks to [@imlonghao](https://github.com/imlonghao) ([archlinuxcn/repo@6ca3779](https://github.com/archlinuxcn/repo/commit/6ca3779c99fc1115dc1e9b1cfdf9ffbc67825b96)), this dictionary is available packaged at the [archlinuxcn](https://github.com/archlinuxcn/repo) repository.
 
-Installation steps:
+Installation steps (via archlinuxcn):
 
 1. Add `archlinuxcn` repo to your `pacman.conf`.
 2. Run the installation command:
@@ -49,13 +55,21 @@ sudo apt install fcitx5-pinyin-moegirl
 
 ### NixOS (fcitx5 only)
 
-Thanks to [@Guanran928](https://github.com/Guanran928) ([NixOS/nixpkgs@74bc509](https://github.com/NixOS/nixpkgs/commit/74bc5097dd56009a06621a604084b236ee8d58e0)), this dictionary is available packaged at the Nix repository.
+Thanks to [@Guanran928](https://github.com/Guanran928) ([NixOS/nixpkgs@74bc509](https://github.com/NixOS/nixpkgs/commit/74bc5097dd56009a06621a604084b236ee8d58e0)), this dictionary is available at the Nix repository.
 
-Installation steps: [See NixOS wiki](https://nixos.wiki/wiki/Nix_package_manager) - the package name is `fcitx5-pinyin-moegirl`.
+Installation steps: [see NixOS wiki](https://nixos.wiki/wiki/Nix_package_manager).
+
+The package name is `fcitx5-pinyin-moegirl`.
+
+### Gentoo (fcitx5 only, via gentoo-zh overlay)
+
+Thanks to gentoo-zh maintainers, this dictionary is available at the gentoo-zh overlay.
+
+Installation steps: (I don't know much about Gentoo - if you need this, you must know much more than me on Gentoo :D)
+
+The package name is [`fcitx-pinyin-moegirl`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl) or [`fcitx-pinyin-moegirl-bin`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl-bin).
 
 ### My distro is not listed!
-
-Please download the file via Releases
 
 1. [Download the latest version](https://github.com/outloudvi/mw2fcitx/releases/latest) of `moegirl.dict` (for fcitx5) / `moegirl.dict.yaml` (for RIME) from releases.
 2. Copy it to `/usr/share/fcitx5/pinyin/dictionaries/` (for fcitx5) / `/usr/share/rime-data/` (for RIME).
