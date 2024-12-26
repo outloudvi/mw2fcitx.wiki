@@ -20,6 +20,12 @@ With [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72d
 >
 > These packages are built by packagers of the corresponding repository. In some rare cases, we are unable to fix issues related to these packages. 
 
+### plum (東風破) / rime-install
+
+```sh
+rime-install outloudvi/mw2fcitx@pkg-moegirl
+```
+
 ### Arch Linux (via AUR or archlinuxcn)
 
 Thanks to BryanLiang, DeepChirp and ryosuke, this dictionary is available on AUR: [`fcitx5-pinyin-moegirl`](https://aur.archlinux.org/packages/fcitx5-pinyin-moegirl) and [`rime-pinyin-moegirl`](https://aur.archlinux.org/packages/rime-pinyin-moegirl).
