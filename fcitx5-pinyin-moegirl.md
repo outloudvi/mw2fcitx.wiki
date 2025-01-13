@@ -78,7 +78,7 @@ sudo apt install fcitx5-pinyin-moegirl
 ### 我的发行版未列出！
 
 1. [下载最新版本](https://github.com/outloudvi/mw2fcitx/releases/latest)
-2. 将其复制到 `/usr/share/fcitx5/pinyin/dictionaries/` （对于FCITX5）或 `/usr/share/rime-data/` （对于 RIME）。
+2. 将其复制到 `/usr/share/fcitx5/pinyin/dictionaries/` （对于 fcitx5）或 `/usr/share/rime-data/` （对于 RIME）。
 3. （对于 RIME）将此字典添加到您的配置中。
 
 ---
