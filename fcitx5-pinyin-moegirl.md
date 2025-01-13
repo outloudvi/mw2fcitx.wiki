@@ -4,7 +4,7 @@
 
 ## 额外字典
 
-我们使用 [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72dab1ac53ec53ec53eca106badf3d36f36fld1658abe58abe58abe5/utils/pagelink.ext.py) 扩展了字典美容：
+我们使用 [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72dab1ac53ec53ec53eca106badf3d36f36fld1658abe58abe58abe5/utils/pagelink.ext.py) 扩展了字典内容：
 
 * [extras/pcr.txt](https://github.com/outloudvi/mw2fcitx/commit/86d1313fe148907c0280de80de8be14c53fcc8a9346a) - 来自 [Template:公主连结Re:Dive/登场人物](https://zh.moegirl.org.cn/Template:公主连结Re:Dive/登场人物)
   * `python utils/pagelink.ext.py https://zh.moegirl.org.cn/api.php Template:公主连结Re:Dive/登场人物`
