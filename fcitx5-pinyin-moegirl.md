@@ -20,6 +20,11 @@
 >
 > 这些软件包是由相应发行版库的打包者构建。在个别情况下，我们无法解决与这些软件包有关的问题。
 
+| fcitx5 版本 | RIME 版本 |
+|------------|-----------|
+| [![Packaging status](https://repology.org/badge/vertical-allrepos/fcitx5-pinyin-moegirl.svg)](https://repology.org/project/fcitx5-pinyin-moegirl/versions) | [![Packaging status](https://repology.org/badge/vertical-allrepos/rime-pinyin-moegirl.svg)](https://repology.org/project/rime-pinyin-moegirl/versions) |
+
+
 ### plum（东风破） / rime-install
 
 ```sh
@@ -104,6 +109,11 @@ With [utils/pagelink.ext.py](https://github.com/outloudvi/mw2fcitx/blob/9c39b72d
 > [!NOTE]
 >
 > These packages are built by packagers of the corresponding repository. In some rare cases, we are unable to fix issues related to these packages. 
+
+| fcitx5 format | RIME format |
+|------------|-----------|
+| [![Packaging status](https://repology.org/badge/vertical-allrepos/fcitx5-pinyin-moegirl.svg)](https://repology.org/project/fcitx5-pinyin-moegirl/versions) | [![Packaging status](https://repology.org/badge/vertical-allrepos/rime-pinyin-moegirl.svg)](https://repology.org/project/rime-pinyin-moegirl/versions) |
+
 
 ### plum (東風破) / rime-install
 
