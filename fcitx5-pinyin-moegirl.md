@@ -1,3 +1,5 @@
+[English version](#en)
+
 构建状态：![字典构建](https://github.com/outloudvi/mw2fcitx/workflows/Build%20dictionary/badge.svg)
 
 关于萌娘百科 (zh.moegirl.org.cn) 字典构建的流程，请参阅[`pkg-moegirl`](https://github.com/outloudvi/mw2fcitx/tree/pkg-moegirl)分支。
@@ -89,6 +91,8 @@ sudo apt install fcitx5-pinyin-moegirl
 3. （对于 RIME）将此字典添加到您的配置中。
 
 ---
+
+<h1 id="en"></h1>
 
 Build status: ![Build dictionary](https://github.com/outloudvi/mw2fcitx/workflows/Build%20dictionary/badge.svg)
 
