@@ -48,7 +48,7 @@ rime-install outloudvi/mw2fcitx@pkg-moegirl
 
 ``` sh
 sudo pacman -S fcitx5-pinyin-moegirl
-# sudo apt install rime-pinyin-moegirl # 对于 RIME
+# sudo pacman -S rime-pinyin-moegirl # 对于 RIME
 ```
 
 3. （对于 RIME）将此字典添加到您的配置中。
@@ -59,11 +59,11 @@ sudo pacman -S fcitx5-pinyin-moegirl
 
 安装步骤：
 
-1. 运行安装命令：
+1. 运行安装命令（亦可用 `apt` 替代 `oma`）：
 
 ``` sh
-sudo apt install fcitx5-pinyin-moegirl
-# sudo apt install rime-pinyin-moegirl # 对于 RIME
+sudo oma install fcitx5-pinyin-moegirl
+# sudo oma install rime-pinyin-moegirl # 对于 RIME
 ```
 
 2. （对于 RIME）将此字典添加到您的配置中。
@@ -142,7 +142,7 @@ Installation steps (via archlinuxcn):
 
 ``` sh
 sudo pacman -S fcitx5-pinyin-moegirl
-# sudo apt install rime-pinyin-moegirl # for RIME
+# sudo pacman -S rime-pinyin-moegirl # for RIME
 ```
 
 3. (for RIME) Add this dictionary to your config.
@@ -153,11 +153,11 @@ Thanks to [@eatradish](https://github.com/eatradish) ([AOSC-Dev/aosc-os-abbs@4f4
 
 Installation steps:
 
-1. Run the installation command:
+1. Run the installation command (you may also replace `oma` with `apt`):
 
 ``` sh
-sudo apt install fcitx5-pinyin-moegirl
-# sudo apt install rime-pinyin-moegirl # for RIME
+sudo oma install fcitx5-pinyin-moegirl
+# sudo oma install rime-pinyin-moegirl # for RIME
 ```
 
 2. (for RIME) Add this dictionary to your config.
