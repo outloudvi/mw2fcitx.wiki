@@ -70,7 +70,7 @@ sudo oma install fcitx5-pinyin-moegirl
 
 ### NixOS （仅 fcitx5）
 
-感谢 [@Guanran928](https://github.com/Guanran928)（[NixOS/nixpkgs@74bc509](https://github.com/NixOS/nixpkgs/commit/74bc5097dd56009a06621a604084b236ee8d58e0)），此字典可在 AOSC 官方源获取。
+感谢 [@Guanran928](https://github.com/Guanran928)（[NixOS/nixpkgs@74bc509](https://github.com/NixOS/nixpkgs/commit/74bc5097dd56009a06621a604084b236ee8d58e0)），此字典可在 Nixpkgs stable/unstable 源获取。
 
 安装步骤：[参见 NixOS wiki](https://nixos.wiki/wiki/Nix_package_manager).
 
@@ -164,7 +164,7 @@ sudo oma install fcitx5-pinyin-moegirl
 
 ### NixOS (fcitx5 only)
 
-Thanks to [@Guanran928](https://github.com/Guanran928) ([NixOS/nixpkgs@74bc509](https://github.com/NixOS/nixpkgs/commit/74bc5097dd56009a06621a604084b236ee8d58e0)), this dictionary is available at the Nix repository.
+Thanks to [@Guanran928](https://github.com/Guanran928) ([NixOS/nixpkgs@74bc509](https://github.com/NixOS/nixpkgs/commit/74bc5097dd56009a06621a604084b236ee8d58e0)), this dictionary is available at the Nixpkgs stable/unstable repository.
 
 Installation steps: [see NixOS wiki](https://nixos.wiki/wiki/Nix_package_manager).
 
