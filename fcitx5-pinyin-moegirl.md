@@ -82,7 +82,7 @@ sudo oma install fcitx5-pinyin-moegirl
 
 安装步骤：（我对 Gentoo 了解浅薄；如果您需要安装此软件包，您一定比我更了解 Gentoo）
 
-包名为 [`fcitx-pinyin-moegirl`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl) 或 [`fcitx-pinyin-moegirl-bin`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl-bin)。
+包名为 [`fcitx-pinyin-moegirl`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl)。
 
 ### 我的发行版未列出！
 
@@ -176,7 +176,7 @@ Thanks to gentoo-zh maintainers, this dictionary is available at the gentoo-zh o
 
 Installation steps: (I don't know much about Gentoo - if you need this, you must know much more than me on Gentoo :D)
 
-The package name is [`fcitx-pinyin-moegirl`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl) or [`fcitx-pinyin-moegirl-bin`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl-bin).
+The package name is [`fcitx-pinyin-moegirl`](https://gpo.zugaina.org/app-dicts/fcitx-pinyin-moegirl).
 
 ### My distro is not listed!
 
