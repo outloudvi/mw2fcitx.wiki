@@ -76,9 +76,9 @@ sudo oma install fcitx5-pinyin-moegirl
 
 包名为 `fcitx5-pinyin-moegirl`。
 
-### gentoo（透过 gentoo-zh overlay，仅 fcitx5）
+### gentoo（透过 gentoo-zh overlay）
 
-感谢 gentoo-zh 的维护者，此字典可在 gentoo-zh overlay 获取。
+感谢 gentoo-zh 的维护者，此字典可在 gentoo-zh overlay 获取。通过 `fcitx` 及 `rime` 的 USE 标志，可以安装适用于 fcitx5 及 RIME 的词库版本。
 
 安装步骤：（我对 Gentoo 了解浅薄；如果您需要安装此软件包，您一定比我更了解 Gentoo）
 
@@ -170,9 +170,9 @@ Installation steps: [see NixOS wiki](https://nixos.wiki/wiki/Nix_package_manager
 
 The package name is `fcitx5-pinyin-moegirl`.
 
-### Gentoo (fcitx5 only, via gentoo-zh overlay)
+### Gentoo (via gentoo-zh overlay)
 
-Thanks to gentoo-zh maintainers, this dictionary is available at the gentoo-zh overlay.
+Thanks to gentoo-zh maintainers, this dictionary is available at the gentoo-zh overlay. Dictionary for fcitx5 and RIME can be installed via the corresponding USE flag `fcitx` and `rime`.
 
 Installation steps: (I don't know much about Gentoo - if you need this, you must know much more than me on Gentoo :D)
 
